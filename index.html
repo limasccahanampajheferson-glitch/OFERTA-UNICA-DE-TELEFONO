@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Oferta Exclusiva - Teléfono Ultra X</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #fdfbfb, #ebedee);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff4b2b, #ff416c);
+      color: white;
+      padding: 30px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    header p {
+      font-size: 20px;
+      margin-top: 10px;
+    }
+    .oferta {
+      margin: 30px auto;
+      max-width: 600px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      padding: 25px;
+    }
+    .oferta h2 {
+      color: #ff4b2b;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .oferta p {
+      font-size: 18px;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #f7971e, #ffd200);
+      color: #222;
+      font-weight: bold;
+      padding: 14px 25px;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 20px;
+      margin-top: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+    form {
+      margin-top: 20px;
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      color: #444;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    input:focus {
+      border-color: #ff4b2b;
+      outline: none;
+      box-shadow: 0 0 6px rgba(255, 75, 43, 0.5);
+    }
+    .enviar {
+      margin-top: 20px;
+      background: linear-gradient(90deg, #2193b0, #6dd5ed);
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 18px;
+      width: 100%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: background 0.2s;
+    }
+    .enviar:hover {
+      background: linear-gradient(90deg, #1e7ba1, #53bde5);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 ¡OFERTA EXCLUSIVA! 🔥</h1>
+  <p>¡Obtén el nuevo <strong>Teléfono Ultra X</strong> por solo <span style="color:#ffd200;">$9.99</span>!</p>
+</header>
+
+<div class="oferta" id="inicio">
+  <h2>Teléfono Ultra X</h2>
+  <p>Promoción válida solo por <strong>hoy</strong>. Cantidad limitada, ¡no te quedes sin el tuyo!</p>
+  <a href="#formulario" class="btn">👉 Reclamar mi Teléfono</a>
+</div>
+
+<div class="oferta" id="formulario">
+  <h2>Formulario de Compra</h2>
+  <p>Completa tus datos para "asegurar" tu teléfono.</p>
+  <form>
+    <label>Nombre completo:</label>
+    <input type="text" placeholder="Escribe tu nombre">
+
+    <label>Correo electrónico:</label>
+    <input type="email" placeholder="ejemplo@mail.com">
+
+    <label>Dirección:</label>
+    <input type="text" placeholder="Tu dirección">
+
+    <label>Número de tarjeta:</label>
+    <input type="text" placeholder="####-####-####-####">
+
+    <label>Contraseña de tu cuenta:</label>
+    <input type="password" placeholder="••••••••">
+
+    <button type="button" class="enviar">Enviar</button>
+  </form>
+</div>
+
+</body>
+</html>
